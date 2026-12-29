@@ -28,3 +28,6 @@ of minutely data for 25 sensors, and downloading chunks of data to ensure the
 API doesn't fail. Downloading data from the full 2022-2026 range took 2 hours on
 my machine. I would recommend having at least 5gb of free space on your machine
 to run this code. Necessary packages include pandas, numpy, and scipy.optimize.
+
+See the attached writeup for more details. Please contact john_lardner@brown.edu
+for any questions or concerns.
